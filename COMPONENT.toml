@@ -1,0 +1,5 @@
+[component]
+name = "plugin-marketplace-assets"
+version = "0.1.0"
+description = "Static assets for the SigmaOS plugin marketplace"
+license = "GPL-3.0-or-later"
