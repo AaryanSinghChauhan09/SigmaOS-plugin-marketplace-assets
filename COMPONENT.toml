@@ -3,3 +3,10 @@ name = "plugin-marketplace-assets"
 version = "0.1.0"
 description = "Static assets for the SigmaOS plugin marketplace"
 license = "GPL-3.0-or-later"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-plugin-marketplace"
+date = "2026-12-08"
+note = "Empty scaffold repo (metadata only, no implementation). Working alternative exists in SigmaOS-plugin-marketplace. Repo archived (reversible via unarchive)."
+
