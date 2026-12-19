@@ -1,6 +1,6 @@
 ---
 name: sigmaos-plugin-marketplace-assets-maintenance
-description: Maintain SigmaOS-plugin-marketplace-assets (system): Static assets for the SigmaOS plugin marketplace
+description: "Maintain SigmaOS-plugin-marketplace-assets (system): Static assets for the SigmaOS plugin marketplace"
 ---
 
 # SigmaOS-plugin-marketplace-assets Maintenance & Parity Skill
