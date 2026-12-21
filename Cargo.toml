@@ -3,7 +3,7 @@ name = "sigmaos-plugin-marketplace-assets"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-plugin-marketplace-assets"
+description = "Static assets for the SigmaOS plugin marketplace"
 [[bin]]
 name = "sigmaos-plugin-marketplace-assets"
 path = "src/main.rs"
