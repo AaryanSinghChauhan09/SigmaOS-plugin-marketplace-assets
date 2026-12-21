@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 1 source file(s), ~50 non-empty LOC
 - **Tests:** none detected
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-plugin-marketplace`
+
+Empty scaffold repo (metadata only, no implementation). Working alternative exists in SigmaOS-plugin-marketplace. Repo archived (reversible via unarchive).
+
 ## Build & Test
 
 ```sh
