@@ -10,3 +10,5 @@ into = "SigmaOS-plugin-marketplace"
 date = "2026-12-08"
 note = "Empty scaffold repo (metadata only, no implementation). Working alternative exists in SigmaOS-plugin-marketplace. Repo archived (reversible via unarchive)."
 
+[maturity]
+status = "implemented"
